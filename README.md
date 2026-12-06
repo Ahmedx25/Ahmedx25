@@ -73,10 +73,7 @@
 
 ### 📈 GitHub Analytics
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmedx25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=a855f7" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmedx25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=d4af37" />
-</div>
+
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmedx25&theme=tokyonight&hide_border=true&background=0d1117&ring=d4af37&fire=a855f7&currStreakLabel=d4af37" />
